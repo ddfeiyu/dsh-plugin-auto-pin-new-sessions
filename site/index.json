@@ -1,0 +1,57 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Clink plugins",
+    "zh": "Clink 插件"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins shared by the Clink team.",
+    "zh": "Clink 团队分享的 DeepSeek Harness 插件。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-auto-pin-new-sessions",
+      "title": {
+        "en": "Auto-pin new conversations",
+        "zh": "新对话自动置顶"
+      },
+      "description": {
+        "en": "Automatically pins each newly started conversation to the top of the pinned conversations in its workspace group, or of the pinned list in the flat view.",
+        "zh": "自动把每个新开始的对话置顶到所属工作区分组的置顶会话最前面（平铺列表则在置顶会话最前）。"
+      },
+      "icon": "icons/auto-pin-new-sessions.svg",
+      "author": "Ding Sheng",
+      "homepage": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions#readme",
+      "repository": {
+        "url": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions"
+      },
+      "metadata": {
+        "keywords": [
+          "deepseek harness",
+          "dsh",
+          "dsh plugin",
+          "sessions",
+          "pin",
+          "auto pin",
+          "新对话",
+          "自动置顶",
+          "会话"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798707112,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions.git",
+            "commit": "3fb473e5d67b424b59cc00a009547bb67f344553"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.2"
+          }
+        }
+      ]
+    }
+  ]
+}
