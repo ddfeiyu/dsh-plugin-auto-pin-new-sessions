@@ -1,0 +1,56 @@
+{
+  "name": "dsh-plugin-auto-pin-new-sessions",
+  "version": "1.0.0",
+  "description": "Automatically pins newly started conversations to the top of the session list.",
+  "author": "Ding Sheng",
+  "homepage": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "sessions",
+    "pin"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

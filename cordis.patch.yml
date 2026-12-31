@@ -1,0 +1,3 @@
+- insert:
+    - id: auto-pin-new-sessions
+      name: 'dsh-plugin-auto-pin-new-sessions'
