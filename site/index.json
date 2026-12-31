@@ -1,12 +1,12 @@
 {
   "format": 1,
   "title": {
-    "en": "Clink plugins",
-    "zh": "Clink 插件"
+    "en": "ddfeiyu plugins",
+    "zh": "ddfeiyu 插件"
   },
   "description": {
-    "en": "DeepSeek Harness plugins shared by the Clink team.",
-    "zh": "Clink 团队分享的 DeepSeek Harness 插件。"
+    "en": "DeepSeek Harness plugins published by ddfeiyu.",
+    "zh": "由 ddfeiyu 发布的 DeepSeek Harness 插件。"
   },
   "plugins": [
     {
@@ -20,7 +20,7 @@
         "zh": "自动把每个新开始的对话置顶到所属工作区分组的置顶会话最前面（平铺列表则在置顶会话最前）。"
       },
       "icon": "icons/auto-pin-new-sessions.svg",
-      "author": "Ding Sheng",
+      "author": "ddfeiyu",
       "homepage": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions#readme",
       "repository": {
         "url": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions"
@@ -40,8 +40,8 @@
       },
       "versions": [
         {
-          "version": "1.0.1",
-          "publishTimestamp": 1798710131,
+          "version": "1.0.2",
+          "publishTimestamp": 1798710672,
           "source": {
             "type": "npm"
           },
