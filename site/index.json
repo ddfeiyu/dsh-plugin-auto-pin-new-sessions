@@ -41,11 +41,9 @@
       "versions": [
         {
           "version": "1.0.0",
-          "publishTimestamp": 1798707112,
+          "publishTimestamp": 1798709157,
           "source": {
-            "type": "git",
-            "url": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions.git",
-            "commit": "3fb473e5d67b424b59cc00a009547bb67f344553"
+            "type": "npm"
           },
           "engines": {
             "dsh": "^0.4.0-rc.2"
