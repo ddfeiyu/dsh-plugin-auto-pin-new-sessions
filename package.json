@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-auto-pin-new-sessions",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Automatically pins newly started conversations to the top of the session list.",
   "author": "Ding Sheng",
   "homepage": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions#readme",
@@ -36,7 +36,8 @@
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
-    "README.md"
+    "README.md",
+    "site"
   ],
   "icon": "./icon.svg",
   "dsh": {
