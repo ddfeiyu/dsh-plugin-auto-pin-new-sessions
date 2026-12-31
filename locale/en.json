@@ -1,6 +1,7 @@
 {
   "meta": {
     "title": "Auto-pin new conversations",
-    "description": "Automatically pins each newly started conversation to the front of the pinned conversations in its workspace group (or the pinned list in the flat view). Turns on from the moment the plugin is enabled; manually unpinning a conversation is respected and it will not be pinned again. Turning the plugin off stops auto-pinning, while conversations already pinned stay pinned."
+    "description": "Automatically pins each newly started conversation to the front of the pinned conversations in its workspace group (or the pinned list in the flat view). Turns on from the moment the plugin is enabled; manually unpinning a conversation is respected and it will not be pinned again. Turning the plugin off stops auto-pinning, while conversations already pinned stay pinned.",
+    "detail": "docs/DETAIL.md"
   }
 }

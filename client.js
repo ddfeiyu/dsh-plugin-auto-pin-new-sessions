@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-auto-pin-new-sessions',
+  id: 'dsh-plugin-auto-pin-new-sessions',
   factory() {
     return {
       name: 'auto-pin-new-sessions',

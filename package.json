@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-auto-pin-new-sessions",
-  "version": "1.0.2",
+  "version": "1.0.5",
   "description": "Automatically pins newly started conversations to the top of the session list.",
   "author": "ddfeiyu",
   "homepage": "https://github.com/ddfeiyu/dsh-plugin-auto-pin-new-sessions#readme",
@@ -37,6 +37,8 @@
     "locale/*.json",
     "icon.svg",
     "README.md",
+    "README.zh.md",
+    "docs",
     "site"
   ],
   "icon": "./icon.svg",
